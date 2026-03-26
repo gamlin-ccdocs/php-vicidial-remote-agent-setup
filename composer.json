@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/vicidial-remote-agent-setup",
+    "description": "VICIdial Remote Agent Setup: NAT Traversal, WebRTC, and SIP Configuration",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "remote",
+        "agent",
+        "setup"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-remote-agent-setup/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialRemoteAgentSetup\\": "src/"
+        }
+    }
+}
